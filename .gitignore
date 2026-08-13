@@ -1,0 +1,35 @@
+# Environment variables / API keys
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+.streamlit/secrets.toml
+
+# Generated vector databases
+vector_store/
+faiss_index/
+chroma_db/
